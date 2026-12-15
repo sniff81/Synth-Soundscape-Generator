@@ -13,4 +13,5 @@ Keyboard Shortcuts:
 [3] Toggle Babbling Brook<br>
 [4] Toggle Wind<br>
 [5] Toggle Rocks<br><br>
+[6] Toggle Bamboo<br><br>
 [Q] Quit
