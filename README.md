@@ -12,8 +12,9 @@ Keyboard Shortcuts:
 [2] Toggle Fireplace<br>
 [3] Toggle Babbling Brook<br>
 [4] Toggle Wind<br>
-[5] Toggle Rocks<br>
-[6] Toggle Bamboo<br><br>
+[5] Toggle Earth<br>
+[6] Toggle Bamboo<br>
+[7] Toggle Birds<br><br>
 [Q] Quit
 <br><br>
 
