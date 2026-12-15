@@ -19,3 +19,4 @@ Keyboard Shortcuts:
 [Q] Quit
 <br><br>
 
+<img width="720" height="1604" alt="1000248152" src="https://github.com/user-attachments/assets/fdd8e866-abf1-4e7a-a088-087cf46520ca" />
