@@ -14,8 +14,8 @@ Keyboard Shortcuts:
 [4] Toggle Wind<br>
 [5] Toggle Earth<br>
 [6] Toggle Bamboo<br>
-[7] Toggle Birds<br><br>
+[7] Toggle Birds<br>
+[8] Toggle Rain<br><br>
 [Q] Quit
 <br><br>
 
-<img width="720" height="1604" alt="1000248120" src="https://github.com/user-attachments/assets/e0dd7f56-2ea2-4016-ace9-c74d31823c78" />
