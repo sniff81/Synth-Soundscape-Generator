@@ -15,3 +15,6 @@ Keyboard Shortcuts:
 [5] Toggle Rocks<br>
 [6] Toggle Bamboo<br><br>
 [Q] Quit
+<br><br>
+
+<img width="720" height="1604" alt="1000248102" src="https://github.com/user-attachments/assets/bb3c4e76-74ef-4f78-8a15-26cdece0a6a5" />
