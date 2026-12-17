@@ -1,7 +1,12 @@
 # Synth-Soundscape-Generator
 A synthetic soundscape generator for relaxation
-<br>
-<br>
+<br><br>
+Preview:
+<br><br>
+
+https://youtube.com/shorts/1jUOEcl1eGc?feature=shared
+
+<br><br>
 Compile with:
 <br><br>
 gcc -O2 -Wall -Wextra synthsoundscape.c -o soundscape -lSDL2 -lm -pthread
