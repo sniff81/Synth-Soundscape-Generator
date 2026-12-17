@@ -6,16 +6,18 @@ Compile with:
 <br><br>
 gcc -O2 -Wall -Wextra synthsoundscape.c -o soundscape -lSDL2 -lm -pthread
 <br><br>
+No audio files used. All sounds are synthetic and random.
+<br><br>
 Keyboard Shortcuts:
 <br><br>
-[1] Toggle Whitenoise<br>
-[2] Toggle Fireplace<br>
-[3] Toggle Babbling Brook<br>
-[4] Toggle Wind<br>
-[5] Toggle Cave Water<br>
-[6] Toggle Bamboo<br>
-[7] Toggle Birds<br>
-[8] Toggle Rain<br><br>
+[1] Toggle "White Noise with Delta Binaural Beats"<br>
+[2] Toggle "Fireplace"<br>
+[3] Toggle "Babbling Brook"<br>
+[4] Toggle "Wind"<br>
+[5] Toggle "Cave Water"<br>
+[6] Toggle "Bamboo"<br>
+[7] Toggle "Birds"<br>
+[8] Toggle "Rain"<br><br>
 [Q] Quit
 <br><br>
 
