@@ -12,11 +12,13 @@ Keyboard Shortcuts:
 [2] Toggle Fireplace<br>
 [3] Toggle Babbling Brook<br>
 [4] Toggle Wind<br>
-[5] Toggle Earth<br>
+[5] Toggle Cave Water<br>
 [6] Toggle Bamboo<br>
 [7] Toggle Birds<br>
 [8] Toggle Rain<br><br>
 [Q] Quit
 <br><br>
 
-<img width="720" height="1604" alt="1000248152" src="https://github.com/user-attachments/assets/fdd8e866-abf1-4e7a-a088-087cf46520ca" />
+<img width="720" height="1604" alt="1000251069" src="https://github.com/user-attachments/assets/c8274b02-122c-42ec-b512-ac0d81b3a2d8" />
+
+
