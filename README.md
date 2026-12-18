@@ -1,6 +1,8 @@
 # Synth-Soundscape-Generator
 A synthetic soundscape generator for relaxation
 <br><br>
+<img width="600" height="600" alt="1000251611" src="https://github.com/user-attachments/assets/dbb6a28c-a59c-409e-8418-cef9d8c71a91" />
+<br><br>
 Preview:
 <br><br>
 A compact synthetic soundscape generator (under 1 MB of source code) designed for relaxation and entertainment. Instead of relying on bulky audio samples, it synthesizes nature-inspired sound engines that you can independently toggle on or off to layer custom ambient mixes. Built on SDL2 for cross-platform output across Linux and Termux (Android), with a modular audio backend that can be readily adapted to PulseAudio or ALSA.<br><br>
