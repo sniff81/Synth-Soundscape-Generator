@@ -3383,7 +3383,7 @@ static int bchime_was_enabled = 0;
 
 /* Irregular wind-driven curtain. Rates are hits per second. */
 #define BCHIME_RATE_CALM  1.0
-#define BCHIME_RATE_WIND  10.0
+#define BCHIME_RATE_WIND  3.0
 #define BCHIME_GUST_MIN   0.45
 #define BCHIME_GUST_MAX   2.40
 #define BCHIME_DOUBLE_CHANCE 0.22
