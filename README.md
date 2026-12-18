@@ -9,7 +9,7 @@ https://youtube.com/shorts/1jUOEcl1eGc?feature=shared
 <br><br>
 Compile with:
 <br><br>
-gcc -O2 -Wall -Wextra synthsoundscape.c -o soundscape -lSDL2 -lm -pthread
+gcc -O2 -Wall -Wextra diamond.c -o soundscape -lSDL2 -lm -pthread
 <br><br>
 No audio files used. All sounds are synthetic and random.
 <br><br>
