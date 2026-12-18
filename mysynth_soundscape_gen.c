@@ -5537,18 +5537,18 @@ static void print_controls(void) {
 
     /* Redraw a clean, vertically aligned selection menu. */
     printf("\033[2J\033[3J\033[1;1H");
-    printf("\n  Synthetic SOUNDscape\n");
-    printf("  --------------------\n\n");
-    printf("  🌫️   [1] White noise : %s\n", g_white_noise_enabled ? "ON" : "OFF");
-    printf("  🔥  [2] Fire        : %s\n", g_fire_enabled ? "ON" : "OFF");
-    printf("  💧  [3] Water       : %s\n", g_water_enabled ? "ON" : "OFF");
-    printf("  🌬️   [4] Wind        : %s\n", g_wind_enabled ? "ON" : "OFF");
-    printf("  💧  [5] Cave water  : %s\n", g_cave_enabled ? "ON" : "OFF");
-    printf("  🎋  [6] Bamboo      : %s\n", g_bamboo_enabled ? "ON" : "OFF");
-    printf("  🐦  [7] Birds       : %s\n", g_birds_enabled ? "ON" : "OFF");
-    printf("  🌧️   [8] Rain        : %s\n", g_rain_enabled ? "ON" : "OFF");
-    printf("  🚪  [Q] Quit\n\n");
-    printf("  Press a number to toggle an engine.\n");
+    printf("\nSynthetic Soundscape Generator\n");
+    printf("--------------------\n\n");
+    printf("[1] White noise    : %s\n", g_white_noise_enabled ? "ON" : "OFF");
+    printf("[2] Fireplace      : %s\n", g_fire_enabled ? "ON" : "OFF");
+    printf("[3] Babbling Brook : %s\n", g_water_enabled ? "ON" : "OFF");
+    printf("[4] Wind/Air       : %s\n", g_wind_enabled ? "ON" : "OFF");
+    printf("[5] Cave Water     : %s\n", g_cave_enabled ? "ON" : "OFF");
+    printf("[6] Bamboo Chimes  : %s\n", g_bamboo_enabled ? "ON" : "OFF");
+    printf("[7] Birds          : %s\n", g_birds_enabled ? "ON" : "OFF");
+    printf("[8] Rain           : %s\n", g_rain_enabled ? "ON" : "OFF");
+    printf("[Q] Quit\n\n");
+    printf("Press a number to toggle an engine.\n");
     fflush(stdout);
 }
 
