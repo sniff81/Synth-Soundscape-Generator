@@ -3,6 +3,15 @@ A synthetic soundscape generator for relaxation
 <br><br>
 Preview:
 <br><br>
+A compact synthetic soundscape generator (under 1 MB of source code) designed for relaxation and entertainment. Instead of relying on bulky audio samples, it synthesizes nature-inspired sound engines that you can independently toggle on or off to layer custom ambient mixes. Built on SDL2 for cross-platform output across Linux and Termux (Android), with a modular audio backend that can be readily adapted to PulseAudio or ALSA.<br><br>
+​Key Highlights
+<br><br>
+​Nature-based synthesis: Multiple procedural/synthetic sound engines modeled on natural environments.<br>
+​Interactive mixing: Enable or disable individual engines on the fly to blend ambient textures.<br>
+​Tiny footprint: Full source code is less than 1 MB.<br>
+​Portable audio: Uses SDL2 across Linux and Termux on Android, with straightforward portability to PulseAudio or ALSA.<br>
+​Purpose-built: Focused on calm background audio, focus, and entertainment.
+<br><br>
 Compile with:
 <br><br>
 gcc -O2 -Wall -Wextra SSGX_deep.c -o soundscape -lSDL2 -lm -pthread
