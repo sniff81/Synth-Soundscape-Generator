@@ -9,4 +9,4 @@ gcc -O2 -Wall -Wextra SSGX_deep.c -o soundscape -lSDL2 -lm -pthread
 <br><br>
 No audio files used. All sounds are synthetic and random.
 <br><br>
-<img width="720" height="1604" alt="1000251589" src="https://github.com/user-attachments/assets/d98f870c-1399-4cd0-8b59-48fe3cc70b40" />
+<img width="720" height="1604" alt="1000251609" src="https://github.com/user-attachments/assets/f84e319b-f4a3-4471-8250-2c9b384ec2f3" />
