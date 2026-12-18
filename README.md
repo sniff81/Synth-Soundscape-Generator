@@ -5,7 +5,7 @@ Preview:
 <br><br>
 Compile with:
 <br><br>
-gcc -O2 -Wall -Wextra mysynth_soundscape_gen.c -o soundscape -lSDL2 -lm -pthread
+gcc -O2 -Wall -Wextra SSGX_deep.c -o soundscape -lSDL2 -lm -pthread
 <br><br>
 No audio files used. All sounds are synthetic and random.
 <br><br>
