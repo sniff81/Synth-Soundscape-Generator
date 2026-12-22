@@ -16,7 +16,7 @@ A compact synthetic soundscape generator (under 1 MB of source code) designed fo
 <br><br>
 Compile with:
 <br><br>
-gcc -O2 -Wall -Wextra SSGXFFFXG.c -o soundscape -lSDL2 -lm -pthread
+gcc -O2 -Wall -Wextra SynthXenPro.c -o soundscape -lSDL2 -lm -pthread
 <br><br>
 <img width="720" height="1604" alt="1000254322" src="https://github.com/user-attachments/assets/02ce4de9-0a7d-4d30-bc1b-ddfac80632e2" />
 
