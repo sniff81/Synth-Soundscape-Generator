@@ -10,7 +10,7 @@ A compact synthetic soundscape generator (under 15 MB of source code) designed f
 <br><br>
 ​Nature-based synthesis: Multiple procedural/synthetic sound engines modeled on natural environments.<br><br>
 ​Interactive mixing: Enable or disable individual engines on the fly to blend ambient textures.<br><br>
-​Tiny footprint: Full source code is less than 1 MB.<br><br>
+​Tiny footprint: Full source code is less than 15 MB.<br><br>
 ​Portable audio: Uses SDL2 across Linux and Termux on Android, with straightforward portability to PulseAudio or ALSA.<br><br>
 ​Purpose-built: Focused on calm background audio, focus, and entertainment.
 <br><br>
