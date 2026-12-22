@@ -18,6 +18,7 @@ Compile with:
 <br><br>
 gcc -O2 -Wall -Wextra SSGXFFFXG.c -o soundscape -lSDL2 -lm -pthread
 <br><br>
-<img width="720" height="1604" alt="1000253460" src="https://github.com/user-attachments/assets/20b79000-4fd8-4c62-8795-877e64b55939" />
+<img width="720" height="1604" alt="1000254322" src="https://github.com/user-attachments/assets/02ce4de9-0a7d-4d30-bc1b-ddfac80632e2" />
+
 
 
